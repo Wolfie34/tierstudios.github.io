@@ -234,5 +234,22 @@
   "footer.assetStore": "Unity Asset Store",
   "footer.discord": "Communauté Discord",
   "footer.lang": "Langue",
-  "footer.langAuto": "Auto"
+  "footer.langAuto": "Auto",
+  "index.yarn.kicker": "Mobile · Puzzle apaisant",
+  "index.yarn.title": "Yarn Story est disponible sur Google Play",
+  "index.yarn.desc": "Bienvenue dans Yarn Story, une aventure puzzle douce et relaxante tricotée avec amour !",
+  "index.yarn.desc2": "Chaque niveau est un plateau emmêlé de flèches de laine colorées. Touchez ou glissez pour faire pivoter chaque pièce jusqu'à ce que toutes les flèches forment un seul chemin fluide. Cela commence simplement et calmement, puis évolue vers des casse-têtes malins qui vous rendront accro.",
+  "index.yarn.tag2": "Gameplay relaxant",
+  "index.yarn.tag3": "Bientôt sur l'App Store",
+  "index.yarn.btn": "Voir sur Google Play",
+  "games.library.ysStatus": "Sur Google Play",
+  "games.library.platformPc": "PC",
+  "games.library.platformMobile": "Mobile",
+  "news.item.ysAppStore.title": "Yarn Story arrive très bientôt sur l'App Store",
+  "news.item.ysAppStore.desc": "Déjà disponible sur Google Play, Yarn Story arrivera très prochainement sur l'App Store pour les joueurs iOS.",
+  "news.item.ysAppStore.cta": "Télécharger sur Google Play",
+  "asset.framePilot.desc": "Importez vos designs Figma directement dans Unity uGUI et sprites grâce au navigateur intégré. TextMeshPro, masques et rendu vectoriel local.",
+  "asset.meshPilot.desc": "Boîte à outils tout-en-un pour vos maillages dans Unity. Découpez, fusionnez, alignez les pivots et rebouchez les trous dans la Scene View.",
+  "asset.omniRig.desc": "Outil unifié de rigging 2D, 3D et Canvas UI dans Unity. Chaînes d'os rapides, poids automatiques, peinture des poids et restauration en un clic.",
+  "asset.ultimateText.desc": "Sublimez TextMeshPro avec des animations de caractères, effets machine à écrire et styles de matériaux SDF en couches. Aperçu en direct en Edit Mode."
 }

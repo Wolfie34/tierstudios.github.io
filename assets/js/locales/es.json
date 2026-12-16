@@ -234,5 +234,22 @@
   "footer.assetStore": "Unity Asset Store",
   "footer.discord": "Comunidad de Discord",
   "footer.lang": "Idioma",
-  "footer.langAuto": "Auto"
+  "footer.langAuto": "Auto",
+  "index.yarn.kicker": "Móvil · Puzle relajante",
+  "index.yarn.title": "Yarn Story ya está en Google Play",
+  "index.yarn.desc": "¡Bienvenido a Yarn Story, una acogedora y relajante aventura de puzles tejida con cariño!",
+  "index.yarn.desc2": "Cada nivel es un tablero enredado de flechas de hilo de colores. Toca o desliza para girar cada pieza hasta que todas las flechas se conecten en un único camino fluido. Empieza de forma sencilla y relajante, y luego evoluciona hacia ingeniosos acertijos que te engancharán.",
+  "index.yarn.tag2": "Jugabilidad relajante",
+  "index.yarn.tag3": "Próximamente en App Store",
+  "index.yarn.btn": "Ver en Google Play",
+  "games.library.ysStatus": "En Google Play",
+  "games.library.platformPc": "PC",
+  "games.library.platformMobile": "Móvil",
+  "news.item.ysAppStore.title": "Yarn Story llegará muy pronto al App Store",
+  "news.item.ysAppStore.desc": "Ya disponible en Google Play, Yarn Story llegará muy pronto al App Store para jugadores de iOS.",
+  "news.item.ysAppStore.cta": "Descargar en Google Play",
+  "asset.framePilot.desc": "Importa diseños de Figma directamente a Unity uGUI y sprites con navegador integrado. TextMeshPro, máscaras y renderizado vectorial local.",
+  "asset.meshPilot.desc": "Kit todo en uno de flujo de mallas dentro de Unity. Divide, combina, ajusta pivotes y rellena huecos directamente en Scene View.",
+  "asset.omniRig.desc": "Herramienta unificada de rigging 2D, 3D y Canvas UI en Unity. Cadenas de huesos rápidas, pesos automáticos, pintado de pesos y restauración en un clic.",
+  "asset.ultimateText.desc": "Eleva TextMeshPro con animaciones de caracteres, efectos de máquina de escribir y estilos de material SDF en capas. Vista previa en vivo en Edit Mode."
 }

@@ -234,5 +234,22 @@
   "footer.assetStore": "Unity Asset Store",
   "footer.discord": "Discord-Community",
   "footer.lang": "Sprache",
-  "footer.langAuto": "Automatisch"
+  "footer.langAuto": "Automatisch",
+  "index.yarn.kicker": "Mobil · Gemütliches Puzzle",
+  "index.yarn.title": "Yarn Story ist jetzt bei Google Play",
+  "index.yarn.desc": "Willkommen bei Yarn Story, einem liebevoll gestrickten, entspannenden Puzzle-Abenteuer!",
+  "index.yarn.desc2": "Jedes Level ist ein verschlungenes Brett aus bunten Garnpfeilen. Tippe oder wische, um jedes Teil zu drehen, bis alle Pfeile zu einem fließenden Pfad verbunden sind. Es beginnt einfach und entspannend und entwickelt sich zu cleveren Knobeleien, die dich nicht mehr loslassen.",
+  "index.yarn.tag2": "Entspannendes Gameplay",
+  "index.yarn.tag3": "Bald im App Store",
+  "index.yarn.btn": "Bei Google Play ansehen",
+  "games.library.ysStatus": "Bei Google Play",
+  "games.library.platformPc": "PC",
+  "games.library.platformMobile": "Mobil",
+  "news.item.ysAppStore.title": "Yarn Story erscheint bald im App Store",
+  "news.item.ysAppStore.desc": "Yarn Story ist bereits bei Google Play verfügbar und erscheint schon bald auch im App Store für iOS-Spieler.",
+  "news.item.ysAppStore.cta": "Bei Google Play holen",
+  "asset.framePilot.desc": "Importiere Figma-Designs mit integriertem Browser direkt in Unity uGUI & Sprites. TextMeshPro, Masken und lokales Vektor-Rendering.",
+  "asset.meshPilot.desc": "All-in-One-Mesh-Workflow-Toolkit für Unity. Meshes teilen, zusammenführen, Pivots ausrichten und Löcher direkt in der Scene View schließen.",
+  "asset.omniRig.desc": "Einheitliches 2D-, 3D- & Canvas-UI-Rigging-Tool in Unity. Schnelle Bone-Ketten, Auto-Weights, Weight Painting und Ein-Klick-Wiederherstellung.",
+  "asset.ultimateText.desc": "Werte TextMeshPro mit Zeichenanimationen, Schreibmaschineneffekten und mehrschichtigen SDF-Materialstilen auf. Live-Vorschau im Edit Mode."
 }

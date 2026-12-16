@@ -234,5 +234,22 @@
   "footer.assetStore": "Unity Asset Store",
   "footer.discord": "Społeczność Discord",
   "footer.lang": "Język",
-  "footer.langAuto": "Auto"
+  "footer.langAuto": "Auto",
+  "index.yarn.kicker": "Mobilna · Relaksująca łamigłówka",
+  "index.yarn.title": "Yarn Story już w Google Play",
+  "index.yarn.desc": "Witaj w Yarn Story — przytulnej, relaksującej przygodzie logicznej wydzierganej z miłością!",
+  "index.yarn.desc2": "Każdy poziom to splątana plansza kolorowych strzałek z włóczki. Stuknij lub przesuń, aby obrócić każdy element, aż wszystkie strzałki połączą się w jedną płynną ścieżkę. Zaczyna się prosto i spokojnie, a potem przeradza w sprytne łamigłówki, które wciągają bez reszty.",
+  "index.yarn.tag2": "Relaksująca rozgrywka",
+  "index.yarn.tag3": "Wkrótce w App Store",
+  "index.yarn.btn": "Zobacz w Google Play",
+  "games.library.ysStatus": "W Google Play",
+  "games.library.platformPc": "PC",
+  "games.library.platformMobile": "Mobilna",
+  "news.item.ysAppStore.title": "Yarn Story już wkrótce w App Store",
+  "news.item.ysAppStore.desc": "Dostępne już w Google Play Yarn Story wkrótce trafi także do App Store dla graczy iOS.",
+  "news.item.ysAppStore.cta": "Pobierz z Google Play",
+  "asset.framePilot.desc": "Importuj projekty z Figmy prosto do Unity uGUI i sprite'ów przez wbudowaną przeglądarkę. TextMeshPro, maski i lokalne renderowanie wektorowe.",
+  "asset.meshPilot.desc": "Kompleksowy zestaw narzędzi do siatek w Unity. Dziel, łącz, ustawiaj pivoty i łataj otwory bezpośrednio w Scene View.",
+  "asset.omniRig.desc": "Zunifikowane narzędzie do riggingu 2D, 3D i Canvas UI w Unity. Szybkie łańcuchy kości, automatyczne wagi, malowanie wag i przywracanie jednym kliknięciem.",
+  "asset.ultimateText.desc": "Rozbuduj TextMeshPro o animacje znaków, efekt maszyny do pisania i warstwowe style SDF. Podgląd na żywo w Edit Mode."
 }

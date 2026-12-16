@@ -234,5 +234,22 @@
   "footer.assetStore": "Unity Asset Store",
   "footer.discord": "Сообщество Discord",
   "footer.lang": "Язык",
-  "footer.langAuto": "Авто"
+  "footer.langAuto": "Авто",
+  "index.yarn.kicker": "Мобильная · Уютная головоломка",
+  "index.yarn.title": "Yarn Story уже в Google Play",
+  "index.yarn.desc": "Добро пожаловать в Yarn Story — уютное и расслабляющее приключение-головоломку, связанное с любовью!",
+  "index.yarn.desc2": "Каждый уровень — это запутанное поле из разноцветных стрелок из пряжи. Нажимайте или проводите пальцем, чтобы поворачивать фрагменты, пока все стрелки не соединятся в единый плавный путь. Игра начинается просто и спокойно, а затем превращается в хитроумные головоломки, от которых невозможно оторваться.",
+  "index.yarn.tag2": "Расслабляющий геймплей",
+  "index.yarn.tag3": "Скоро в App Store",
+  "index.yarn.btn": "Открыть в Google Play",
+  "games.library.ysStatus": "В Google Play",
+  "games.library.platformPc": "ПК",
+  "games.library.platformMobile": "Мобильная",
+  "news.item.ysAppStore.title": "Yarn Story очень скоро выйдет в App Store",
+  "news.item.ysAppStore.desc": "Игра Yarn Story уже доступна в Google Play и совсем скоро появится в App Store для игроков на iOS.",
+  "news.item.ysAppStore.cta": "Скачать в Google Play",
+  "asset.framePilot.desc": "Импортируйте макеты Figma прямо в Unity uGUI и спрайты через встроенный браузер. Поддержка TextMeshPro, масок и локального векторного рендеринга.",
+  "asset.meshPilot.desc": "Универсальный набор инструментов для работы с мешами в Unity. Разделение, объединение, настройка пивотов и закрытие отверстий прямо в Scene View.",
+  "asset.omniRig.desc": "Единый инструмент риггинга для 2D, 3D и Canvas UI в Unity. Быстрые цепочки костей, автовеса, рисование весов и сброс в один клик.",
+  "asset.ultimateText.desc": "Преобразите TextMeshPro с помощью анимации символов, эффекта печатной машинки и многослойных SDF-стилей. Предпросмотр в реальном времени в Edit Mode."
 }

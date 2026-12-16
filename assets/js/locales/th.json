@@ -234,5 +234,22 @@
   "footer.assetStore": "Unity Asset Store",
   "footer.discord": "ชุมชน Discord",
   "footer.lang": "ภาษา",
-  "footer.langAuto": "อัตโนมัติ"
+  "footer.langAuto": "อัตโนมัติ",
+  "index.yarn.kicker": "มือถือ · พัซเซิลผ่อนคลาย",
+  "index.yarn.title": "Yarn Story พร้อมให้เล่นแล้วบน Google Play",
+  "index.yarn.desc": "ยินดีต้อนรับสู่ Yarn Story การผจญภัยไขปริศนาแสนอบอุ่นและผ่อนคลายที่ถักทอด้วยความรัก!",
+  "index.yarn.desc2": "แต่ละด่านคือกระดานที่เต็มไปด้วยลูกศรไหมพรมหลากสี แตะหรือปัดเพื่อหมุนแต่ละชิ้นจนกว่าลูกศรทั้งหมดจะเชื่อมต่อเป็นเส้นทางเดียวที่ลื่นไหล เริ่มต้นอย่างเรียบง่ายและผ่อนคลาย ก่อนพัฒนาเป็นปริศนาลับสมองสุดชาญฉลาดที่ทำให้คุณวางไม่ลง",
+  "index.yarn.tag2": "เล่นสบายผ่อนคลาย",
+  "index.yarn.tag3": "เร็วๆ นี้บน App Store",
+  "index.yarn.btn": "ดูบน Google Play",
+  "games.library.ysStatus": "บน Google Play",
+  "games.library.platformPc": "PC",
+  "games.library.platformMobile": "มือถือ",
+  "news.item.ysAppStore.title": "Yarn Story เร็วๆ นี้บน App Store",
+  "news.item.ysAppStore.desc": "Yarn Story ที่เปิดให้เล่นแล้วบน Google Play กำลังจะมาถึง App Store สำหรับผู้เล่น iOS เร็วๆ นี้",
+  "news.item.ysAppStore.cta": "ดาวน์โหลดบน Google Play",
+  "asset.framePilot.desc": "นำเข้าดีไซน์ Figma สู่ Unity uGUI และสไปรต์โดยตรงผ่านเบราว์เซอร์ในตัว รองรับ TextMeshPro มาสก์ และการเรนเดอร์เวกเตอร์ในเครื่อง",
+  "asset.meshPilot.desc": "ชุดเครื่องมือจัดการเมชครบวงจรใน Unity แยก รวม จัดจุดหมุน และอุดรูโหว่ได้ทันทีใน Scene View",
+  "asset.omniRig.desc": "เครื่องมือริกกิ้งครบชุดสำหรับ 2D, 3D และ Canvas UI ใน Unity วางกระดูกไว คำนวณเวตอัตโนมัติ ระบายเวต และกู้คืนได้ในคลิกเดียว",
+  "asset.ultimateText.desc": "ยกระดับ TextMeshPro ด้วยแอนิเมชันตัวอักษร เอฟเฟกต์พิมพ์ดีด และสไตล์วัสดุ SDF แบบหลายชั้น พร้อมพรีวิวสดใน Edit Mode"
 }

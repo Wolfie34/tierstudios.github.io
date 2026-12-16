@@ -234,5 +234,22 @@
   "footer.assetStore": "Unity Asset Store",
   "footer.discord": "Discord 社区",
   "footer.lang": "语言",
-  "footer.langAuto": "自动"
+  "footer.langAuto": "自动",
+  "index.yarn.kicker": "移动端 · 治愈解谜",
+  "index.yarn.title": "Yarn Story 现已上线 Google Play",
+  "index.yarn.desc": "欢迎来到《Yarn Story》，一场用爱编织的温馨治愈解谜冒险！",
+  "index.yarn.desc2": "每一关都是一块由彩色毛线箭头交织而成的棋盘。轻点或滑动旋转每一块拼图，直到所有箭头连成一条流畅的完整路径。开局轻松惬意，随后逐渐演变为令人欲罢不能的巧妙脑力挑战。",
+  "index.yarn.tag2": "轻松治愈玩法",
+  "index.yarn.tag3": "即将登陆 App Store",
+  "index.yarn.btn": "前往 Google Play 查看",
+  "games.library.ysStatus": "Google Play 现已上线",
+  "games.library.platformPc": "PC",
+  "games.library.platformMobile": "移动端",
+  "news.item.ysAppStore.title": "Yarn Story 即将登陆 App Store",
+  "news.item.ysAppStore.desc": "现已上线 Google Play 的《Yarn Story》即将登陆 App Store，与 iOS 玩家见面。",
+  "news.item.ysAppStore.cta": "在 Google Play 获取",
+  "asset.framePilot.desc": "通过内置浏览器将 Figma 设计直接导入 Unity uGUI 与精灵。支持 TextMeshPro、遮罩与本地矢量渲染。",
+  "asset.meshPilot.desc": "Unity 一站式网格工作流工具包。直接在 Scene View 中拆分、合并网格、对齐轴心并填补孔洞。",
+  "asset.omniRig.desc": "Unity 内统一的 2D、3D 与 Canvas UI 骨骼绑定工具。快速骨骼链、自动权重、权重绘制与一键还原。",
+  "asset.ultimateText.desc": "通过字符动画、打字机效果与分层 SDF 材质样式全面升级 TextMeshPro，支持 Edit Mode 实时预览。"
 }

@@ -53,7 +53,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261016newsL" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261216v2" />
 </head>
 <body class="subpage news-page" data-page="news">
   <div class="grain" aria-hidden="true"></div>
@@ -97,6 +97,7 @@
           <div class="news-game-tag-menu" id="newsGameTagMenu" role="listbox" hidden>
             <button type="button" class="news-game-tag-option is-active" role="option" data-news-game-filter="all" aria-selected="true" data-cursor="hover" data-i18n="news.gameAll">All games</button>
             <button type="button" class="news-game-tag-option" role="option" data-news-game-filter="keep-chaos" aria-selected="false" data-cursor="hover">Keep Chaos</button>
+            <button type="button" class="news-game-tag-option" role="option" data-news-game-filter="yarn-story" aria-selected="false" data-cursor="hover">Yarn Story</button>
           </div>
         </div>
       </div>
@@ -113,6 +114,19 @@
         </div>
 
         <div class="news-list" data-news-list data-stagger="90">
+          <article class="news-card reveal" data-news-type="announcement" data-news-game="yarn-story">
+            <div class="news-card-meta">
+              <span class="news-card-tag label" data-i18n="news.filterAnnouncement">Announcements</span>
+              <time class="news-card-date label" datetime="2026-12-16">Dec 16, 2026</time>
+            </div>
+            <h2 class="news-card-title display" data-i18n="news.item.ysAppStore.title">Yarn Story is coming soon to the App Store</h2>
+            <p class="news-card-excerpt" data-i18n="news.item.ysAppStore.desc">Already available on Google Play, Yarn Story is heading to the App Store soon for iOS players.</p>
+            <div class="news-card-actions">
+              <a href="https://play.google.com/store/apps/details?id=com.RestPlay.YarnStory" class="news-card-link" target="_blank" rel="noopener" data-cursor="hover" data-i18n="news.item.ysAppStore.cta">Get on Google Play</a>
+              <span class="news-card-game label">Yarn Story</span>
+            </div>
+          </article>
+
           <article class="news-card reveal" data-news-type="announcement" data-news-game="keep-chaos">
             <div class="news-card-meta">
               <span class="news-card-tag label" data-i18n="news.filterAnnouncement">Announcements</span>
@@ -147,7 +161,7 @@
             <h2 class="news-card-title display" data-i18n="news.item.coop.title">Online co-op development begins</h2>
             <p class="news-card-excerpt" data-i18n="news.item.coop.desc">We started building online play on July 10. Local and online PvE co-op for up to four players is at the heart of Keep Chaos.</p>
             <div class="news-card-actions">
-              <a href="https://discord.gg/keepchaos" class="news-card-link" target="_blank" rel="noopener" data-cursor="hover" data-i18n="news.item.coop.cta">Join Discord</a>
+              <a href="https://discord.gg/WsU6nMEZNv" class="news-card-link" target="_blank" rel="noopener" data-cursor="hover" data-i18n="news.item.coop.cta">Join Discord</a>
               <span class="news-card-game label">Keep Chaos</span>
             </div>
           </article>
@@ -157,7 +171,7 @@
 
         <aside class="news-aside reveal" data-delay="160">
           <p class="news-aside-text" data-i18n="news.aside">Want build updates and playtests first? Join the Discord community.</p>
-          <a href="https://discord.gg/keepchaos" class="btn-primary" target="_blank" rel="noopener" data-cursor="hover">
+          <a href="https://discord.gg/WsU6nMEZNv" class="btn-primary" target="_blank" rel="noopener" data-cursor="hover">
             <span data-i18n="news.asideBtn">Join Discord</span>
           </a>
         </aside>
@@ -178,7 +192,7 @@
             <a href="https://x.com/tiergamestudio" target="_blank" rel="noopener" class="nav-link" data-cursor="hover">Twitter / X</a>
             <a href="https://www.instagram.com/tiergamestudio/" target="_blank" rel="noopener" class="nav-link" data-cursor="hover">Instagram</a>
             <a href="https://www.youtube.com/@TierStudioss" target="_blank" rel="noopener" class="nav-link" data-cursor="hover">YouTube</a>
-            <a href="https://discord.gg/keepchaos" target="_blank" rel="noopener" class="nav-link" data-cursor="hover">Discord</a>
+            <a href="https://discord.gg/WsU6nMEZNv" target="_blank" rel="noopener" class="nav-link" data-cursor="hover">Discord</a>
             <a href="https://assetstore.unity.com/publishers/124104" target="_blank" rel="noopener" class="nav-link" data-cursor="hover">Unity</a>
           </div>
         </div>
@@ -189,7 +203,7 @@
     </footer>
   </div>
 
-  <script src="/assets/js/i18n.js?v=20261016tag"></script>
-  <script src="/assets/js/script.js?v=20261016tag"></script>
+  <script src="/assets/js/i18n.js?v=20261216v4"></script>
+  <script src="/assets/js/script.js?v=20261216v2"></script>
 </body>
 </html>

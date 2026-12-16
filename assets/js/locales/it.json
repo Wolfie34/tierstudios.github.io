@@ -234,5 +234,22 @@
   "footer.assetStore": "Unity Asset Store",
   "footer.discord": "Community Discord",
   "footer.lang": "Lingua",
-  "footer.langAuto": "Auto"
+  "footer.langAuto": "Auto",
+  "index.yarn.kicker": "Mobile · Puzzle rilassante",
+  "index.yarn.title": "Yarn Story è ora su Google Play",
+  "index.yarn.desc": "Benvenuto in Yarn Story, un'accogliente e rilassante avventura puzzle lavorata a maglia con amore!",
+  "index.yarn.desc2": "Ogni livello è una tavola intrecciata di frecce di filato colorate. Tocca o scorri per ruotare ogni pezzo finché tutte le frecce non si collegano in un unico percorso fluido. Inizia in modo semplice e rilassante, poi si trasforma in ingegnosi rompicapi che ti conquisteranno.",
+  "index.yarn.tag2": "Gameplay rilassante",
+  "index.yarn.tag3": "Presto su App Store",
+  "index.yarn.btn": "Vedi su Google Play",
+  "games.library.ysStatus": "Su Google Play",
+  "games.library.platformPc": "PC",
+  "games.library.platformMobile": "Mobile",
+  "news.item.ysAppStore.title": "Yarn Story arriva molto presto su App Store",
+  "news.item.ysAppStore.desc": "Già disponibile su Google Play, Yarn Story arriverà prestissimo anche su App Store per i giocatori iOS.",
+  "news.item.ysAppStore.cta": "Scarica su Google Play",
+  "asset.framePilot.desc": "Importa i design Figma direttamente in Unity uGUI e sprite con browser integrato. TextMeshPro, maschere e rendering vettoriale locale.",
+  "asset.meshPilot.desc": "Toolkit tutto in uno per il workflow delle mesh in Unity. Dividi, unisci, allinea i pivot e chiudi i fori direttamente nella Scene View.",
+  "asset.omniRig.desc": "Strumento unificato di rigging 2D, 3D e Canvas UI in Unity. Catene di ossa rapide, pesi automatici, weight painting e ripristino in un clic.",
+  "asset.ultimateText.desc": "Potenzia TextMeshPro con animazioni dei caratteri, effetti macchina da scrivere e stili SDF a livelli. Anteprima live in Edit Mode."
 }

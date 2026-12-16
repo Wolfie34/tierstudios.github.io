@@ -234,5 +234,22 @@
   "footer.assetStore": "Unity Asset Store",
   "footer.discord": "Discord コミュニティ",
   "footer.lang": "言語",
-  "footer.langAuto": "自動"
+  "footer.langAuto": "自動",
+  "index.yarn.kicker": "モバイル · 癒やし系パズル",
+  "index.yarn.title": "Yarn Story が Google Play で配信中",
+  "index.yarn.desc": "愛情を込めて編まれた、心安らぐパズルアドベンチャー『Yarn Story』へようこそ！",
+  "index.yarn.desc2": "各ステージはカラフルな毛糸の矢印が絡み合うボードです。タップまたはスワイプでピースを回転させ、すべての矢印を1つのなめらかな道につなげましょう。最初はシンプルで穏やかに始まり、やがて夢中になる奥深い脳トレパズルへと進化します。",
+  "index.yarn.tag2": "リラックスプレイ",
+  "index.yarn.tag3": "App Store 近日配信",
+  "index.yarn.btn": "Google Play で見る",
+  "games.library.ysStatus": "Google Play で配信中",
+  "games.library.platformPc": "PC",
+  "games.library.platformMobile": "モバイル",
+  "news.item.ysAppStore.title": "Yarn Story が App Store にまもなく登場",
+  "news.item.ysAppStore.desc": "Google Play で配信中の Yarn Story が、iOS プレイヤー向けにまもなく App Store でも配信されます。",
+  "news.item.ysAppStore.cta": "Google Play で入手",
+  "asset.framePilot.desc": "内蔵ブラウザから Figma デザインを Unity uGUI やスプライトへ直接インポート。TextMeshPro・マスク・ローカルベクター描画に対応。",
+  "asset.meshPilot.desc": "Unity 内で完結するオールインワンメッシュツールキット。Scene View 上で分割・結合・ピボット調整・穴埋めが可能。",
+  "asset.omniRig.desc": "Unity 内で 2D・3D・Canvas UI に対応する統合リギングツール。素早いボーン配置、自動ウェイト、ウェイトペイント、ワンクリック復元に対応。",
+  "asset.ultimateText.desc": "TextMeshPro を文字アニメーション、タイプライター演出、レイヤー式 SDF マテリアルで強化。Edit Mode でリアルタイムプレビュー可能。"
 }

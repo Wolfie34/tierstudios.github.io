@@ -194,7 +194,7 @@ document.addEventListener('DOMContentLoaded', function () {
             '<li><a href="/layer-forge-docs" data-cursor="hover" data-i18n="footer.layerForgeDocs">Layer Forge Docs</a></li>' +
             '<li><a href="/ui-particle-docs" data-cursor="hover" data-i18n="footer.uiParticleDocs">UI Particle Docs</a></li>' +
             '<li><a href="https://assetstore.unity.com/publishers/124104" target="_blank" rel="noopener" data-cursor="hover" data-i18n="footer.assetStore">Unity Asset Store</a></li>' +
-            '<li><a href="https://discord.gg/keepchaos" target="_blank" rel="noopener" data-cursor="hover" data-i18n="footer.discord">Discord Community</a></li>' +
+            '<li><a href="https://discord.gg/WsU6nMEZNv" target="_blank" rel="noopener" data-cursor="hover" data-i18n="footer.discord">Discord Community</a></li>' +
             '<li><a href="/press" data-cursor="hover" data-i18n="footer.pressKit">Press Kit</a></li>' +
             '<li><a href="/privacy" data-cursor="hover" data-i18n="footer.privacy">Privacy</a></li>' +
             '<li><a href="/cookies" data-cursor="hover" data-i18n="footer.cookies">Cookie Policy</a></li>' +
@@ -1059,6 +1059,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (window.tierInitNews) window.tierInitNews();
     if (window.tierInitGamesWipCode) window.tierInitGamesWipCode();
     if (window.tierInitDemoLaunch) window.tierInitDemoLaunch();
+    if (window.tierInitChromaVideo) window.tierInitChromaVideo();
     if (window.tierI18n && window.tierI18n.applyLang) window.tierI18n.applyLang();
     primeGamesBanner();
   }
@@ -1158,6 +1159,197 @@ window.tierInitDemoLaunch = function () {
       hero.style.setProperty('--my', '0');
     });
   }
+};
+
+window.tierInitChromaVideo = function () {
+  var wraps = document.querySelectorAll('[data-chroma-wrap]');
+  if (!wraps.length) return;
+
+  var vsSrc =
+    'attribute vec2 a_pos;' +
+    'varying vec2 v_uv;' +
+    'void main(){' +
+    '  v_uv = vec2(a_pos.x * 0.5 + 0.5, 0.5 - a_pos.y * 0.5);' +
+    '  gl_Position = vec4(a_pos, 0.0, 1.0);' +
+    '}';
+
+  var fsSrc =
+    'precision mediump float;' +
+    'uniform sampler2D u_tex;' +
+    'uniform vec2 u_texel;' +
+    'varying vec2 v_uv;' +
+    'vec2 rgb2cbcr(vec3 c){' +
+    '  float cb = -0.168736 * c.r - 0.331264 * c.g + 0.5 * c.b;' +
+    '  float cr =  0.5 * c.r - 0.418688 * c.g - 0.081312 * c.b;' +
+    '  return vec2(cb, cr);' +
+    '}' +
+    'float keyAlpha(vec3 c, vec2 keyCbCr){' +
+    '  float dist = distance(rgb2cbcr(c), keyCbCr);' +
+    '  float gEx = c.g - max(c.r, c.b);' +
+    '  float a = smoothstep(0.18, 0.34, dist);' +
+    '  if (gEx > 0.05) {' +
+    '    a = min(a, 1.0 - smoothstep(0.05, 0.16, gEx));' +
+    '  }' +
+    '  if (gEx < 0.01) a = 1.0;' +
+    '  return a;' +
+    '}' +
+    'void main(){' +
+    '  if (v_uv.x < 0.015 || v_uv.x > 0.985 || v_uv.y < 0.015 || v_uv.y > 0.965) {' +
+    '    gl_FragColor = vec4(0.0);' +
+    '    return;' +
+    '  }' +
+    '  vec3 col = texture2D(u_tex, v_uv).rgb;' +
+    '  vec3 k1 = texture2D(u_tex, vec2(0.04, 0.04)).rgb;' +
+    '  vec3 k2 = texture2D(u_tex, vec2(0.96, 0.04)).rgb;' +
+    '  vec3 key = (k1 + k2) * 0.5;' +
+    '  if (key.g <= max(key.r, key.b) + 0.08) {' +
+    '    key = vec3(0.0, 0.95, 0.0);' +
+    '  }' +
+    '  vec2 keyCbCr = rgb2cbcr(key);' +
+    '  float a = keyAlpha(col, keyCbCr);' +
+    '  float aL = keyAlpha(texture2D(u_tex, v_uv + vec2(-u_texel.x, 0.0)).rgb, keyCbCr);' +
+    '  float aR = keyAlpha(texture2D(u_tex, v_uv + vec2( u_texel.x, 0.0)).rgb, keyCbCr);' +
+    '  float aT = keyAlpha(texture2D(u_tex, v_uv + vec2(0.0, -u_texel.y)).rgb, keyCbCr);' +
+    '  float aB = keyAlpha(texture2D(u_tex, v_uv + vec2(0.0,  u_texel.y)).rgb, keyCbCr);' +
+    '  float aMin = min(min(aL, aR), min(aT, aB));' +
+    '  float alpha = mix(a, min(a, aMin), 0.72);' +
+    '  alpha = smoothstep(0.15, 0.92, alpha);' +
+    '  float maxRB = max(col.r, col.b);' +
+    '  if (col.g > maxRB) {' +
+    '    float spill = col.g - maxRB;' +
+    '    col.g = maxRB;' +
+    '    col.r = min(1.0, col.r + spill * 0.12);' +
+    '    col.b = min(1.0, col.b + spill * 0.12);' +
+    '  }' +
+    '  gl_FragColor = vec4(col * alpha, alpha);' +
+    '}';
+
+  function compile(gl, type, src) {
+    var sh = gl.createShader(type);
+    gl.shaderSource(sh, src);
+    gl.compileShader(sh);
+    if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) return null;
+    return sh;
+  }
+
+  wraps.forEach(function (wrap) {
+    if (wrap.dataset.chromaReady) return;
+    wrap.dataset.chromaReady = '1';
+
+    var video = wrap.querySelector('[data-chroma-source]');
+    var canvas = wrap.querySelector('[data-chroma-canvas]');
+    if (!video || !canvas) return;
+
+    video.muted = true;
+    video.loop = true;
+    video.playsInline = true;
+    video.removeAttribute('controls');
+
+    var ensurePlay = function () {
+      var p = video.play();
+      if (p && typeof p.catch === 'function') p.catch(function () {});
+    };
+    ensurePlay();
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden && video.paused) ensurePlay();
+    });
+
+    var gl =
+      canvas.getContext('webgl', { alpha: true, premultipliedAlpha: true, antialias: true }) ||
+      canvas.getContext('experimental-webgl', { alpha: true, premultipliedAlpha: true });
+
+    if (gl) {
+      var vs = compile(gl, gl.VERTEX_SHADER, vsSrc);
+      var fs = compile(gl, gl.FRAGMENT_SHADER, fsSrc);
+      if (vs && fs) {
+        var prog = gl.createProgram();
+        gl.attachShader(prog, vs);
+        gl.attachShader(prog, fs);
+        gl.linkProgram(prog);
+        gl.useProgram(prog);
+
+        var buf = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+        var loc = gl.getAttribLocation(prog, 'a_pos');
+        gl.enableVertexAttribArray(loc);
+        gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+        var texelLoc = gl.getUniformLocation(prog, 'u_texel');
+
+        var tex = gl.createTexture();
+        gl.bindTexture(gl.TEXTURE_2D, tex);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+
+        gl.clearColor(0, 0, 0, 0);
+
+        var drawGl = function () {
+          if (video.readyState >= 2) {
+            if (video.videoWidth && video.videoHeight) {
+              var maxH = 920;
+              var scale = Math.min(1, maxH / video.videoHeight);
+              var tw = Math.round(video.videoWidth * scale);
+              var th = Math.round(video.videoHeight * scale);
+              if (canvas.width !== tw || canvas.height !== th) {
+                canvas.width = tw;
+                canvas.height = th;
+                gl.viewport(0, 0, tw, th);
+              }
+              if (texelLoc) gl.uniform2f(texelLoc, 1.5 / tw, 1.5 / th);
+            }
+            gl.bindTexture(gl.TEXTURE_2D, tex);
+            gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, video);
+            gl.clear(gl.COLOR_BUFFER_BIT);
+            gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+          }
+          if (typeof video.requestVideoFrameCallback === 'function') {
+            video.requestVideoFrameCallback(drawGl);
+          } else {
+            requestAnimationFrame(drawGl);
+          }
+        };
+
+        if (typeof video.requestVideoFrameCallback === 'function') {
+          video.requestVideoFrameCallback(drawGl);
+        } else {
+          requestAnimationFrame(drawGl);
+        }
+        return;
+      }
+    }
+
+    // 2D Canvas fallback if WebGL is unavailable
+    var ctx = canvas.getContext('2d', { willReadFrequently: true });
+    if (!ctx) return;
+    var draw2d = function () {
+      if (video.readyState >= 2 && video.videoWidth && video.videoHeight) {
+        var tw = 360;
+        var th = Math.round((video.videoHeight / video.videoWidth) * tw);
+        if (canvas.width !== tw || canvas.height !== th) {
+          canvas.width = tw;
+          canvas.height = th;
+        }
+        ctx.drawImage(video, 0, 0, tw, th);
+        var frame = ctx.getImageData(0, 0, tw, th);
+        var d = frame.data;
+        for (var i = 0; i < d.length; i += 4) {
+          var r = d[i], g = d[i + 1], b = d[i + 2];
+          var excess = g - Math.max(r, b);
+          if (excess > 45 && g > 90) {
+            d[i + 3] = 0;
+          } else if (excess > 15 && g > 70) {
+            d[i + 3] = Math.round(255 * (1 - (excess - 15) / 30));
+            d[i + 1] = Math.max(r, b);
+          }
+        }
+        ctx.putImageData(frame, 0, 0);
+      }
+      requestAnimationFrame(draw2d);
+    };
+    requestAnimationFrame(draw2d);
+  });
 };
 
 window.tierInitGamesWipCode = function () {
@@ -3197,7 +3389,7 @@ window.tierInitGamesLb = function () {
     var key = normPath(url.pathname);
     if (cache[key]) return Promise.resolve(cache[key]);
     if (pending[key]) return pending[key];
-    pending[key] = fetch(url.pathname, { credentials: 'same-origin' })
+    pending[key] = fetch(url.pathname, { credentials: 'same-origin', cache: 'no-cache' })
       .then(function (res) {
         if (!res.ok) throw new Error('nav');
         return res.text();

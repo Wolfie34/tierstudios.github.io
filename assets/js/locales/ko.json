@@ -234,5 +234,22 @@
   "footer.assetStore": "Unity Asset Store",
   "footer.discord": "Discord 커뮤니티",
   "footer.lang": "언어",
-  "footer.langAuto": "자동"
+  "footer.langAuto": "자동",
+  "index.yarn.kicker": "모바일 · 힐링 퍼즐",
+  "index.yarn.title": "Yarn Story가 지금 Google Play에 출시되었습니다",
+  "index.yarn.desc": "사랑으로 짜인 아늑하고 편안한 퍼즐 어드벤처, Yarn Story에 오신 것을 환영합니다!",
+  "index.yarn.desc2": "각 레벨은 알록달록한 털실 화살표가 얽힌 보드입니다. 모든 화살표가 하나의 부드러운 길로 연결될 때까지 탭하거나 스와이프해 조각을 회전하세요. 단순하고 편안하게 시작해 어느새 푹 빠지게 되는 기발한 두뇌 퍼즐로 이어집니다.",
+  "index.yarn.tag2": "편안한 게임플레이",
+  "index.yarn.tag3": "App Store 곧 출시",
+  "index.yarn.btn": "Google Play에서 보기",
+  "games.library.ysStatus": "Google Play 출시",
+  "games.library.platformPc": "PC",
+  "games.library.platformMobile": "모바일",
+  "news.item.ysAppStore.title": "Yarn Story가 곧 App Store에 출시됩니다",
+  "news.item.ysAppStore.desc": "Google Play에서 서비스 중인 Yarn Story가 iOS 플레이어를 위해 곧 App Store에서도 출시될 예정입니다.",
+  "news.item.ysAppStore.cta": "Google Play에서 받기",
+  "asset.framePilot.desc": "내장 브라우저로 Figma 디자인을 Unity uGUI와 스프라이트로 바로 가져오세요. TextMeshPro, 마스크, 로컬 벡터 렌더링 지원.",
+  "asset.meshPilot.desc": "Unity 에디터용 올인원 메시 워크플로우 툴킷. 씬 뷰에서 메시 분할, 병합, 피벗 정렬, 구멍 메우기를 바로 처리합니다.",
+  "asset.omniRig.desc": "Unity 내 2D, 3D, Canvas UI 통합 리깅 도구. 빠른 본 배치, 자동 웨이트, 웨이트 페인팅, 원클릭 복원을 지원합니다.",
+  "asset.ultimateText.desc": "문자 애니메이션, 타자기 효과, 레이어드 SDF 머티리얼 스타일로 TextMeshPro를 한 단계 업그레이드하세요. Edit Mode 실시간 미리보기 지원."
 }
